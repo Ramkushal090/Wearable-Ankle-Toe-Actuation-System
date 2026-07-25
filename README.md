@@ -2,9 +2,9 @@
 
 This repository contains the implementation, experimental data, analysis results, and supplementary material for the paper:
 
-> *Design of a Wearable Ankle-Toe Robotic Actuation System for Lower-Limb Conditioning*
+> **Design of a Wearable Ankle-Toe Robotic Actuation System for Lower-Limb Conditioning**
 
-*Accepted at IEEE International Conference on Body Sensor Networks (BSN), 2026.*
+**Accepted at IEEE International Conference on Body Sensor Networks (BSN), 2026.**
 
 ---
 
@@ -28,7 +28,7 @@ The repository includes the Arduino implementation, experimental datasets, analy
 
 # Repository Structure
 
-text
+```text
 .
 │
 ├── Arduino_codes/
@@ -70,7 +70,7 @@ text
 │      Mechanical layout of the wearable device
 │
 └── README.md
-
+```
 
 ---
 
@@ -84,7 +84,7 @@ The repository contains the datasets used to evaluate the wearable robotic syste
 - Current measurement analysis
 - Wearability assessment
 
-The processed figures included in the paper are available in the *Experimental_analysis* directory.
+The processed figures included in the paper are available in the **Experimental_analysis** directory.
 
 ---
 
@@ -115,26 +115,26 @@ The processed figures included in the paper are available in the *Experimental_a
 
 If you find this repository useful in your research, please cite:
 
-bibtex
+```bibtex
 @inproceedings{Bachhu2026Wearable,
   title={Design of a Wearable Ankle-Toe Robotic Actuation System for Lower-Limb Conditioning},
   author={Ramkushal Bachhu and Shudharshan Ashok Kumar and Madhav Rao},
   booktitle={IEEE International Conference on Body Sensor Networks (BSN)},
   year={2026}
 }
-
+```
 
 ---
 
 # Authors
 
-*Ramkushal Bachhu*  
+**Ramkushal Bachhu**  
 International Institute of Information Technology Bangalore
 
-*Shudharshan Ashok Kumar*  
+**Shudharshan Ashok Kumar**  
 International Institute of Information Technology Bangalore
 
-*Madhav Rao*  
+**Madhav Rao**  
 International Institute of Information Technology Bangalore
 
 ---
